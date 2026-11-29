@@ -13,6 +13,8 @@ const SECTORS = [
     ["DeclaRenta", "https://declarenta.com/", "Turns reports from foreign brokers such as Interactive Brokers and Degiro into the figures for Spanish tax forms (Modelo 100, 720 and 721), calculations run client-side in the browser.", true],
     ["BJJGraph", "https://bjjgraph.org/", "Free Brazilian jiu-jitsu study tool with an interactive position graph, flashcards, and simulated rolls.", false],
     ["Spoolyard", "https://braedonsaunders.github.io/spoolyard/", "Draws piping isometrics and spool fabrication drawings with cut lengths, weld maps and bills of materials from ASME B16 dimension tables, runs client-side in the browser.", true],
+    ["ReactionMetric", "https://reactionmetric.com/", "Free browser-based reaction time, reflex and mouse double-click tests that work without signup.", false],
+    ["TreadmillPace", "https://treadmillpace.com/", "Converts treadmill speed in mph or km/h to running pace per mile or km and back.", false],
   ]},
   { id: "devtools", label: "DevTools", tools: [
     ["Diffchecker", "https://www.diffchecker.com/", "Compare text, files, images, or JSON side-by-side; no signup required for standard diffs.", false],
@@ -24,6 +26,8 @@ const SECTORS = [
     ["QuickTiny", "https://quicktinyv2.vercel.app/", "Detects pasted JSON, Base64, encoded URLs, timestamps, or lists and routes to the matching tool among 13 free browser utilities; processing runs client-side.", true],
     ["DeployPost", "https://deploypost.com/", "Checks a public website for search metadata, shared-link previews, and email DNS records without an account.", false],
     ["FaviconDL", "https://favicondl.com/", "Downloads the favicon an existing website already uses, at 16-256px as PNG or ICO (SVG when the site provides one), plus a free JSON API that needs no key.", false],
+    ["CurlShot", "https://curlshot.com/", "Takes a screenshot of a web page from its address, whole page or just the top, and downloads it as PNG, JPEG, WebP or PDF; free limits without an account: 5 captures a minute and a daily cap per visitor, full pages up to 6,000 px tall; the page is rendered on CurlShot's server.", false],
+    ["FastTools", "https://fasttools.me/", "Browser developer utilities including a visual crontab generator, JSON to TypeScript/Zod converter, and payment fee calculators; runs client-side in the browser.", true],
   ]},
   { id: "design", label: "Design", tools: [
     ["Photopea", "https://www.photopea.com/", "Photoshop-like image editor that opens PSD, XD, and Sketch files directly in the browser, files processed client-side.", true],
@@ -36,6 +40,7 @@ const SECTORS = [
     ["Engineering on Web CAD", "https://engineeringonweb.com/cad/?lang=en", "Parametric 3D CAD in the browser with constrained sketches, parts, assemblies and technical drawings, exports STL, STEP, IGES and DXF.", false],
     ["PNG to SVG", "https://applore.app/png-to-svg", "Converts PNG, JPG, or WebP images up to 20 MB to full-color SVG with Detailed, Balanced, Simple, and Black & white styles and transparency kept, free, with tracing done in the browser (an optional AI mode requires an account).", false],
     ["Cicada", "https://hexenwerkzeug.com/tools/cicada", "Draws and edits 2D CAD drawings in the browser, imports DXF and exports DXF and SVG, files are not uploaded.", false],
+    ["Minecraft Server Icon Maker", "https://bestmcserverlist.net/tools/server-icon", "Creates a 64×64 server-icon.png for Minecraft servers from templates, letters or an uploaded image.", false],
   ]},
   { id: "productivity", label: "Productivity", tools: [
     ["Pomofocus", "https://pomofocus.io/", "Customizable Pomodoro timer with task tracking, no signup required to start a session.", false],
@@ -57,6 +62,7 @@ const SECTORS = [
     ["VirusTotal", "https://www.virustotal.com/", "Scans a file or URL against dozens of antivirus engines, no signup required for a basic scan.", false],
     ["Cover Your Tracks", "https://coveryourtracks.eff.org/", "Tests how well your browser is protected from tracking and fingerprinting, a project of the EFF.", false],
     ["Metadata Remover", "https://metadataremover.ai/", "Inspects and removes supported file metadata locally in the browser.", true],
+    ["TempMail10min", "https://temp-mail10min.online/", "Generates temporary disposable email addresses with automatic inbox expiration.", false],
   ]},
   { id: "converters", label: "Converters", tools: [
     ["TinyPNG", "https://tinypng.com/", "Compresses PNG, JPEG, and WebP images (free tier: up to 20 images per batch, 5MB each).", false],
@@ -71,6 +77,7 @@ const SECTORS = [
     ["PageFold", "https://pagefold.tooleek.com/en/", "Merges, splits, reorders, rotates, compresses, page-numbers and watermarks PDFs; files are processed client-side in the browser and are not uploaded.", true],
     ["EML to PDF", "https://emltopdf.net/", "Opens .eml and .msg email files and saves each one as a PDF, files are read client-side and not uploaded, and images from the internet are not loaded unless you choose to (free tier: one PDF per email, no limit; a ZIP of all PDFs and one merged PDF are paid).", true],
     ["PKPASS Viewer", "https://pkpassviewer.com/", "Opens Apple Wallet .pkpass files in any browser, including on Android and Windows, and shows the pass and its barcode, the file is read client-side and not uploaded (free: viewing and PNG export; print-ready PDF export is paid).", true],
+    ["PDFZippy", "https://pdfzippy.com/", "37 PDF tools to merge, split, compress, convert, edit, sign, protect and OCR PDFs; files are processed client-side in the browser and are not uploaded.", true],
   ]},
   { id: "text-writing", label: "Text & Writing", tools: [
     ["LanguageTool", "https://languagetool.org/", "Grammar, spelling, and style checker supporting 30+ languages, no signup required for the free version.", false],
@@ -81,5 +88,6 @@ const SECTORS = [
     ["CharCount", "https://charcount.app/", "Free character, word, and text counter with support for 11 languages, client-side processing.", true],
     ["Word Counter Suite", "https://wordcountersuite.com", "Free word counter and text analysis toolkit with 15+ tools including character counter, case converter, and reading time calculator.", false],
     ["Compare Two Lists", "https://comparetwolists.net/", "Compares pasted lists and TXT, CSV or XLSX single-column data to find shared values, one-sided differences and duplicates, with exports, list processing runs client-side.", true],
+    ["CuteFontGen", "https://cutefontgen.com/", "Free Unicode font style generator for cute, kawaii, bubble and Instagram bio text.", false],
   ]},
 ];
