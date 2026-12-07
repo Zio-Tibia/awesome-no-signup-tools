@@ -52,6 +52,7 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 
 ## Design
 
+- [Photo Tool Shed](https://phototoolshed.com/) - Resizes images, converts formats such as HEIC and WebP, and makes palettes or collages directly in the browser.
 - [Photopea](https://www.photopea.com/) - Photoshop-like image editor that opens PSD, XD, and Sketch files directly in the browser, no signup, files processed client-side.
 - [Excalidraw](https://excalidraw.com/) - Free virtual whiteboard for sketches and diagrams, no signup, open-source, runs entirely client-side.
 - [Coolors](https://coolors.co/) - Color palette generator, no signup required to generate and explore palettes (saving palettes requires an account).
