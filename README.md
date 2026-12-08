@@ -36,6 +36,7 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [ReactionMetric](https://reactionmetric.com/) - Free browser-based reaction time, reflex and mouse double-click tests that work without signup.
 - [TreadmillPace](https://treadmillpace.com/) - Converts treadmill speed in mph or km/h to running pace per mile or km and back, with no signup.
 
+- [Yu-Gi-Oh! Combo Atlas](https://yugiohcombo.com/) - Step-by-step Yu-Gi-Oh! combo guides with card text popups, a hand simulator, banlist tracker and card database, free with no signup.
 ## DevTools
 
 - [Diffchecker](https://www.diffchecker.com/) - Compare text, files, images, or JSON side-by-side; no signup required for standard diffs.
