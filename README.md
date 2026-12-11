@@ -35,6 +35,7 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [Spoolyard](https://braedonsaunders.github.io/spoolyard/) - Draws piping isometrics and spool fabrication drawings with cut lengths, weld maps and bills of materials from ASME B16 dimension tables, no signup, runs client-side in the browser.
 - [ReactionMetric](https://reactionmetric.com/) - Free browser-based reaction time, reflex and mouse double-click tests that work without signup.
 - [TreadmillPace](https://treadmillpace.com/) - Converts treadmill speed in mph or km/h to running pace per mile or km and back, with no signup.
+- [Display Checkup](https://www.displaycheckup.com/) - Runs full-screen checks for dead pixels, uniformity, burn-in, and refresh timing on monitors and OLED panels, no account required; tests run client-side and reports are saved locally in the browser.
 
 ## DevTools
 
