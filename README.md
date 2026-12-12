@@ -36,6 +36,8 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [ReactionMetric](https://reactionmetric.com/) - Free browser-based reaction time, reflex and mouse double-click tests that work without signup.
 - [TreadmillPace](https://treadmillpace.com/) - Converts treadmill speed in mph or km/h to running pace per mile or km and back, with no signup.
 
+- [SpinWheelNames](https://spinwheelnames.com/wheel-of-names) - Free, ad-supported wheel of names picker with weighted odds, elimination mode, CSV import and share links, no signup; optional Premium removes ads.
+
 ## DevTools
 
 - [Diffchecker](https://www.diffchecker.com/) - Compare text, files, images, or JSON side-by-side; no signup required for standard diffs.
