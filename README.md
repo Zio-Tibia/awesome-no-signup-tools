@@ -115,7 +115,7 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [Word Counter Suite](https://wordcountersuite.com) - Free word counter and text analysis toolkit with 15+ tools including character counter, case converter, and reading time calculator, no signup required.
 - [Compare Two Lists](https://comparetwolists.net/) - Compares pasted lists and TXT, CSV or XLSX single-column data to find shared values, one-sided differences and duplicates, with exports, no signup, list processing runs client-side.
 - [CuteFontGen](https://cutefontgen.com/) - Free Unicode font style generator for cute, kawaii, bubble and Instagram bio text with no signup.
-- [Case Converter Tool](https://case-converter-tool.com/) - Converts text between 13 case styles, including Title Case, Sentence case, camelCase, snake_case and kebab-case, no signup required.
+- [Case Converter Tool](https://case-converter-tool.com/) - Converts pasted text to Sentence case, lower case, UPPER CASE, Capitalized Case, Title Case, alternating case or wide text, with copy and .txt download, no signup required.
 
 ## Contributing
 
