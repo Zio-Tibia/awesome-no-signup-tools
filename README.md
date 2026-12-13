@@ -23,6 +23,7 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 ## Utilities
 
 - [Audio Cutter Online](https://audiocutter.online/) - Cuts, trims, joins, and fades audio files and exports MP3, WAV, FLAC, OGG, M4A, and AIFF, no signup, runs entirely client-side in the browser.
+- [FreeWebApp](https://freewebapp.pages.dev/) - Free online tools and apps hub (BentoPDF, File Viewer, miniPaint, Drawnix, OpenReel Video and more), no signup, install or subscription, tools run in the browser.
 - [FreeToolHub](https://freetoolhub.org/) - Collection of 190+ free calculators and file utilities covering tax, finance, PDF and image work, no signup, runs client-side in the browser.
 - [BuildEstimate](https://buildestimate.xyz/) - Construction material calculators (concrete, brick, paint, tile, gravel) with bag counts and waste allowance in metric and imperial, no signup, calculations run client-side.
 - [Stock Average Calculator](https://stockavg.com/) - Share cost basis, averaging down, dividend, profit and CAGR calculators, no signup, calculations run client-side in the browser.
