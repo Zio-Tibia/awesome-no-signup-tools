@@ -35,6 +35,7 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [Spoolyard](https://braedonsaunders.github.io/spoolyard/) - Draws piping isometrics and spool fabrication drawings with cut lengths, weld maps and bills of materials from ASME B16 dimension tables, no signup, runs client-side in the browser.
 - [ReactionMetric](https://reactionmetric.com/) - Free browser-based reaction time, reflex and mouse double-click tests that work without signup.
 - [TreadmillPace](https://treadmillpace.com/) - Converts treadmill speed in mph or km/h to running pace per mile or km and back, with no signup.
+- [Email Validation LLC email checker](https://email-validation.org/email-checker/) - Checks whether one email address is valid (syntax, domain, mailbox, plus catch-all, disposable and role flags) without sending a message, no signup, the check runs on the site's server (free tier: 5 checks per network per UTC day, plus a shared daily cap for all visitors).
 
 ## DevTools
 
