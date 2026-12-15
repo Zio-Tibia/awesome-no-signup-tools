@@ -50,6 +50,8 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [CurlShot](https://curlshot.com/) - Takes a screenshot of a web page from its address, whole page or just the top, and downloads it as PNG, JPEG, WebP or PDF, no signup; free limits without an account: 5 captures a minute and a daily cap per visitor, full pages up to 6,000 px tall; the page is rendered on CurlShot's server.
 - [FastTools](https://fasttools.me/) - Browser developer utilities including a visual crontab generator, JSON to TypeScript/Zod converter, and payment fee calculators; runs client-side in the browser.
 
+- [Docker Run to Docker Compose Converter](https://freewebapp.pages.dev/docker-run-to-docker-compose-converter) - Converts a docker run command into a Docker Compose YAML service definition, no signup, runs client-side in the browser.
+
 ## Design
 
 - [Photopea](https://www.photopea.com/) - Photoshop-like image editor that opens PSD, XD, and Sketch files directly in the browser, no signup, files processed client-side.
