@@ -35,6 +35,9 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [Spoolyard](https://braedonsaunders.github.io/spoolyard/) - Draws piping isometrics and spool fabrication drawings with cut lengths, weld maps and bills of materials from ASME B16 dimension tables, no signup, runs client-side in the browser.
 - [ReactionMetric](https://reactionmetric.com/) - Free browser-based reaction time, reflex and mouse double-click tests that work without signup.
 - [TreadmillPace](https://treadmillpace.com/) - Converts treadmill speed in mph or km/h to running pace per mile or km and back, with no signup.
+- [Actual Ruler](https://actual-ruler.com/) - Displays an on-screen ruler in inches, centimetres and millimetres at actual size after a one-time screen calibration, no signup.
+- [Tap Tempo](https://tap-tempo.net/) - Measures the BPM of a song by tapping along, with a visual metronome and a note-to-frequency reference table, no signup.
+- [Maze Creator](https://maze-creator.com/) - Generates printable mazes at a chosen size and difficulty and solves a maze image, no signup.
 
 ## DevTools
 
@@ -63,6 +66,8 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [PNG to SVG](https://applore.app/png-to-svg) - Converts PNG, JPG, or WebP images up to 20 MB to full-color SVG with Detailed, Balanced, Simple, and Black & white styles and transparency kept, free with no signup, with tracing done in the browser (an optional AI mode requires an account).
 - [Cicada](https://hexenwerkzeug.com/tools/cicada) - Draws and edits 2D CAD drawings in the browser, imports DXF and exports DXF and SVG, no signup, files are not uploaded.
 - [Minecraft Server Icon Maker](https://bestmcserverlist.net/tools/server-icon) - Creates a 64×64 server-icon.png for Minecraft servers from templates, letters or an uploaded image, no signup.
+- [Font Picker](https://font-picker.com/) - Previews Google Fonts with your own sample text and copies the CSS for the chosen font, no signup.
+- [Color Palette](https://color-palette.net/) - Builds palettes from complementary, analogous, triadic and monochromatic harmonies and copies the HEX values, no signup.
 
 ## Productivity
 
@@ -79,6 +84,7 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [Aulify Gerador de Horários](https://aulify.pt/gerador-de-horarios/) - School timetable builder with a Portuguese interface that handles teacher availability, specialised rooms and continuous blocks and flags conflicts, no signup, data is kept in the browser's local storage.
 - [Tanzhang](https://tanzhang-market-kit.hypebeast2k17.chatgpt.site/en) - Free calculator for one market event’s operating surplus from net receipts, sold-product costs, losses and expenses, no signup; CNY only, with no tax calculation or dedicated export.
 - [Drible Sign PDF](https://drible.co/pdf/sign) - Adds a drawn, typed or uploaded signature, dates and text to a PDF and downloads a signed copy of the same document, no signup, runs client-side in the browser.
+- [Deadline Calculator](https://deadline-calculator.com/) - Adds or subtracts working days from a date using holiday calendars, no signup.
 
 ## Privacy
 
@@ -87,6 +93,7 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [Cover Your Tracks](https://coveryourtracks.eff.org/) - Tests how well your browser is protected from tracking and fingerprinting, no signup, a project of the EFF.
 - [Metadata Remover](https://metadataremover.ai/) - Inspects and removes supported file metadata locally in the browser, no signup required.
 - [TempMail10min](https://temp-mail10min.online/) - Generates temporary disposable email addresses with automatic inbox expiration, no signup required.
+- [Check My Password](https://check-my-password.com/) - Scores a password's strength with an entropy estimate and a crack-time estimate, no signup.
 
 ## Converters
 
@@ -115,6 +122,8 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [Word Counter Suite](https://wordcountersuite.com) - Free word counter and text analysis toolkit with 15+ tools including character counter, case converter, and reading time calculator, no signup required.
 - [Compare Two Lists](https://comparetwolists.net/) - Compares pasted lists and TXT, CSV or XLSX single-column data to find shared values, one-sided differences and duplicates, with exports, no signup, list processing runs client-side.
 - [CuteFontGen](https://cutefontgen.com/) - Free Unicode font style generator for cute, kawaii, bubble and Instagram bio text with no signup.
+- [Cover Letter Generator](https://cover-letter-generator.com/) - Builds a cover letter from a template using the job description and your background, no signup.
+- [Pseudo Generator](https://pseudo-generator.com/) - Generates usernames and gamertags by style, length and theme, no signup.
 
 ## Contributing
 
