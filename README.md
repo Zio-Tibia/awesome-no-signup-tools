@@ -104,7 +104,9 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [PKPASS Viewer](https://pkpassviewer.com/) - Opens Apple Wallet .pkpass files in any browser, including on Android and Windows, and shows the pass and its barcode, no signup, the file is read client-side and not uploaded (free: viewing and PNG export; print-ready PDF export is paid).
 - [PDFZippy](https://pdfzippy.com/) - 37 PDF tools to merge, split, compress, convert, edit, sign, protect and OCR PDFs, no signup; files are processed client-side in the browser and are not uploaded.
 
-## Text & Writing
+- [Velora Foods Baking Pan Size Converter](https://velorafoods.store/baking-pan-size-converter/) - Compares round and rectangular pan areas and estimates a recipe scaling factor, no signup, calculations run in the browser and entries are not uploaded.
+ 
+ ## Text & Writing
 
 - [LanguageTool](https://languagetool.org/) - Grammar, spelling, and style checker supporting 30+ languages, no signup required for the free version.
 - [DeepL Translate](https://www.deepl.com/translator) - Machine translation across 30+ languages, no signup required for the web translator.
