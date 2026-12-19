@@ -104,6 +104,7 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [PKPASS Viewer](https://pkpassviewer.com/) - Opens Apple Wallet .pkpass files in any browser, including on Android and Windows, and shows the pass and its barcode, no signup, the file is read client-side and not uploaded (free: viewing and PNG export; print-ready PDF export is paid).
 - [PDFZippy](https://pdfzippy.com/) - 37 PDF tools to merge, split, compress, convert, edit, sign, protect and OCR PDFs, no signup; files are processed client-side in the browser and are not uploaded.
 
+- [UMD SVG to PNG Converter](https://umd.designoasisco.com/tools/svg-to-png) - Free SVG to PNG converter with no signup; files are processed locally in the browser and are not uploaded.
 ## Text & Writing
 
 - [LanguageTool](https://languagetool.org/) - Grammar, spelling, and style checker supporting 30+ languages, no signup required for the free version.
