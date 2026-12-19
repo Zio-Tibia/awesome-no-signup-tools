@@ -105,6 +105,7 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [PDFZippy](https://pdfzippy.com/) - 37 PDF tools to merge, split, compress, convert, edit, sign, protect and OCR PDFs, no signup; files are processed client-side in the browser and are not uploaded.
 
 ## Text & Writing
+- [Refrigerator Cubic Feet Calculator — Refrigerator Cubic Feet Calculator | CubicCalc](https://cubictofeetcalculator.cc/refrigerator-cubic-feet-calculator/) - Free refrigerator cubic feet calculator. Estimate refrigerator capacity from width, depth, and height in inches, with liters, gallons, usabl
 
 - [LanguageTool](https://languagetool.org/) - Grammar, spelling, and style checker supporting 30+ languages, no signup required for the free version.
 - [DeepL Translate](https://www.deepl.com/translator) - Machine translation across 30+ languages, no signup required for the web translator.
