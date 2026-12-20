@@ -88,6 +88,8 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [Metadata Remover](https://metadataremover.ai/) - Inspects and removes supported file metadata locally in the browser, no signup required.
 - [TempMail10min](https://temp-mail10min.online/) - Generates temporary disposable email addresses with automatic inbox expiration, no signup required.
 
+- [Vimzify Password Generator](https://vimzify.com/tools/password-generator) - Generates random passwords, passphrases and PINs locally with Web Crypto, no signup, passwords are not sent or stored.
+
 ## Converters
 
 - [TinyPNG](https://tinypng.com/) - Compresses PNG, JPEG, and WebP images, no signup required (free tier: up to 20 images per batch, 5MB each).
