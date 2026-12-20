@@ -53,6 +53,7 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 ## Design
 
 - [Photopea](https://www.photopea.com/) - Photoshop-like image editor that opens PSD, XD, and Sketch files directly in the browser, no signup, files processed client-side.
+- [DrawMini](https://drawmini.com) - Paint 11 layout drawing app in the browser for people without Windows, free, no signup, no AI, work saved locally.
 - [Excalidraw](https://excalidraw.com/) - Free virtual whiteboard for sketches and diagrams, no signup, open-source, runs entirely client-side.
 - [Coolors](https://coolors.co/) - Color palette generator, no signup required to generate and explore palettes (saving palettes requires an account).
 - [Google Fonts](https://fonts.google.com/) - Browse and download open-source fonts, no signup required.
