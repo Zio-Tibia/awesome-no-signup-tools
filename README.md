@@ -35,6 +35,7 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [Spoolyard](https://braedonsaunders.github.io/spoolyard/) - Draws piping isometrics and spool fabrication drawings with cut lengths, weld maps and bills of materials from ASME B16 dimension tables, no signup, runs client-side in the browser.
 - [ReactionMetric](https://reactionmetric.com/) - Free browser-based reaction time, reflex and mouse double-click tests that work without signup.
 - [TreadmillPace](https://treadmillpace.com/) - Converts treadmill speed in mph or km/h to running pace per mile or km and back, with no signup.
+- [R36S Game List](https://r36sgamelist.com/) - Searchable index of 32,000+ retro game titles across 44 systems with estimated compatibility ratings for R36 handhelds, no signup.
 
 ## DevTools
 
