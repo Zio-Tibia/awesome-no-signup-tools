@@ -87,6 +87,7 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [Cover Your Tracks](https://coveryourtracks.eff.org/) - Tests how well your browser is protected from tracking and fingerprinting, no signup, a project of the EFF.
 - [Metadata Remover](https://metadataremover.ai/) - Inspects and removes supported file metadata locally in the browser, no signup required.
 - [TempMail10min](https://temp-mail10min.online/) - Generates temporary disposable email addresses with automatic inbox expiration, no signup required.
+- [Local PDF Redactor](https://localutilhub.com/tools/local-pdf-redactor/) - Redacts PDFs by rasterizing pages to flat pixels and stripping Info/XMP metadata and form fields, no signup, runs entirely client-side in the browser.
 
 ## Converters
 
