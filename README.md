@@ -35,6 +35,8 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [Spoolyard](https://braedonsaunders.github.io/spoolyard/) - Draws piping isometrics and spool fabrication drawings with cut lengths, weld maps and bills of materials from ASME B16 dimension tables, no signup, runs client-side in the browser.
 - [ReactionMetric](https://reactionmetric.com/) - Free browser-based reaction time, reflex and mouse double-click tests that work without signup.
 - [TreadmillPace](https://treadmillpace.com/) - Converts treadmill speed in mph or km/h to running pace per mile or km and back, with no signup.
+- [US Soccer Coaching License Pathway Guide](https://soccer-coaching-license-two.vercel.app/) - Find your next U.S. Soccer coaching license in three taps: requirements, course length and published host fees from Grassroots to Pro, plus a checker for the Jan 1, 2027 pathway change, free with no signup.
+
 
 ## DevTools
 
