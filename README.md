@@ -87,6 +87,7 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [Cover Your Tracks](https://coveryourtracks.eff.org/) - Tests how well your browser is protected from tracking and fingerprinting, no signup, a project of the EFF.
 - [Metadata Remover](https://metadataremover.ai/) - Inspects and removes supported file metadata locally in the browser, no signup required.
 - [TempMail10min](https://temp-mail10min.online/) - Generates temporary disposable email addresses with automatic inbox expiration, no signup required.
+- [Eyebrow Shape Simulator](https://eyebrowsimulatorgame.com/eyebrow-shape-try-on) - Preview 6 eyebrow shapes and 5 natural shades on studio models or your own selfie with split-view comparison and 6-shape voting grid PNG export, no signup; photos stay strictly in local browser memory with zero server uploads.
 
 ## Converters
 
