@@ -67,6 +67,7 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 ## Productivity
 
 - [Pomofocus](https://pomofocus.io/) - Customizable Pomodoro timer with task tracking, no signup required to start a session.
+- [WhiteLabelSaaS Margin Calculator](https://whitelabelsaas.io/calculator) - Free browser-based agency reseller margin and break-even calculator for white-label SaaS pricing, no signup required.
 - [World Time Buddy](https://www.worldtimebuddy.com/) - Time zone converter and meeting planner, no signup required to use (sign-in is optional, only needed to save settings).
 - [Desmos](https://www.desmos.com/scientific) - Free scientific and graphing calculator, no signup required.
 - [MindMup](https://www.mindmup.com/) - Browser-based mind mapping tool, no signup required to create a map.
